@@ -96,8 +96,8 @@ Agar proyek dapat dijalankan dan dinilai dengan baik, ikuti aturan berikut:
 
 - Gunakan bahasa pemrograman **Dart** dan **Visual Studio Code** sebagai editor utama sesuai konfigurasi proyek.
 - Pastikan seluruh kode pada Exam 1 dan Exam 2 sudah disimpan sebelum dikumpulkan.
-- Kompres **seluruh folder proyek** ke dalam satu file berformat **ZIP**.
+- Kompres **seluruh folder proyek** ke dalam satu file berformat **ZIP** dan berikan nama lengkap anda pada file (ontoh: RidwanWiranata_dart-semester1.zip).
 - Pastikan seluruh file sumber (`bin/`, `test/`), file konfigurasi (`.vscode/`, `pubspec.yaml`, `pubspec.lock`), serta file pendukung lainnya tetap ada dan **tidak dihapus** agar proyek dapat langsung dibuka dan dijalankan oleh guru saat penilaian.
-- Kumpulkan file ZIP melalui **[Platform Pengumpulan yang Ditentukan Guru]**.
+- Kumpulkan file ZIP melalui **Google Classroom**.
 
 Selamat mengerjakan!
