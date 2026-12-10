@@ -3,10 +3,10 @@ dynamic studentInfo() {
 
   var name;
   var favNumber;
-  var isDicodingStudent;
+  var isRabbaaniiStudent;
 
   // End of TODO 1
-  return [name, favNumber, isDicodingStudent];
+  return [name, favNumber, isRabbaaniiStudent];
 }
 
 dynamic circleArea(num r) {

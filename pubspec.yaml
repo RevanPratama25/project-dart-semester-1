@@ -1,7 +1,7 @@
-name: proyek_submission_mpd
-description: A sample command-line application.
+name: project_dart_semester_1
+description: Starter project Proyek Akhir Semester Pemrograman Dart - Dart Fundamental dan Control Flow.
 version: 1.0.0
-repository: https://github.com/my_org/my_repo
+repository: https://github.com/RevanPratama25/project-dart-semester-1
 
 environment:
   sdk: ^3.10.4

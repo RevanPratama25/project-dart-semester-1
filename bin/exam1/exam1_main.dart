@@ -29,5 +29,5 @@ void main(List<String> args) {
   }
 }
 
-// How to run example =
-// "dart run .\bin\exam1\exam1_main.dart Your Name"
+// Jalankan:
+// dart run bin/exam1/exam1_main.dart "Nama Lengkap"

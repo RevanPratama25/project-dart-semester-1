@@ -11,7 +11,7 @@ void main() {
     expect(sInfo[0], isA<String>(), reason: "Variable name bukan String");
     expect(sInfo[1], isA<int>(), reason: "Variable favNumber bukan integer");
     expect(sInfo[2], isA<bool>(),
-        reason: "Variable isDicodingStudent bukan boolean");
+        reason: "Variable isRabbaaniiStudent bukan boolean");
 
     // Test untuk memeriksa value
     expect(sInfo[0], envValue, reason: "Nilai variable name tidak sesuai");
@@ -20,7 +20,7 @@ void main() {
     expect(sInfo[1] <= 10, true,
         reason: "Variable favNumber tidak dalam range 1-10 (lebih dari 10)");
     expect(sInfo[2], true,
-        reason: "Variable isDicodingStudent tidak bernilai true");
+        reason: "Variable isRabbaaniiStudent tidak bernilai true");
   });
 
   test('Exam 1 - TODO 2', () {
@@ -77,5 +77,6 @@ void main() {
   });
 }
 
-// How to run example =
-// "$ NAME="Your Name" dart test test/exam1_test.dart"
+// Jalankan melalui PowerShell:
+// $env:NAME = "Nama Lengkap"
+// dart test test/exam1_test.dart
